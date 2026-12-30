@@ -51,5 +51,5 @@ It was taken off the internet on purpose. To bring it back, or take it down agai
 
 ## Things only you can do
 1. Decide later whether to bring the demo back (see `HOW-TO-BRING-BACK.md`).
-2. Make the GitHub repository private: its history still holds the copied first version.
-3. If it stays up: EmailJS dashboard, allow only the website address to use the key (Account > Security).
+2. The GitHub repository stays public (your choice, 30 Dec 2026).
+3. If it comes back: EmailJS dashboard, allow only the website address to use the key (Account > Security).

@@ -67,5 +67,5 @@ Firebase website > project **oswago-hospital** > the gear icon > **Project setti
 and the address `oswago-hospital.web.app` can never be used again. The folder on your PC stays.
 
 ## Also remember
-- GitHub: the repository `oswagohospital` is public and its history still holds the copied first version.
-  Make it private: GitHub > the repository > Settings > Change visibility > Private.
+- GitHub: the repository `oswagohospital` stays public (your choice, 30 Dec 2026). Its history still holds the
+  copied first version; to hide it later: GitHub > the repository > Settings > Change visibility > Private.

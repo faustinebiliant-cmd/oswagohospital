@@ -44,5 +44,5 @@ most likely, its photos. All of it is replaced:
 ## Open (owner)
 1. Site is down (30 Dec 2026). Bring back or delete for ever: `HOW-TO-BRING-BACK.md`.
 2. If it stays up: lock the EmailJS public key to the website address (EmailJS dashboard, Account > Security).
-3. The copy of the first version is still in this repository's history on GitHub (commit 43676d9): make the
-   GitHub repository private (Settings > Change visibility).
+3. The repository stays public (owner's decision, 30 Dec 2026: "nothing important"). Its history still holds the
+   first, copied version (commit 43676d9).
