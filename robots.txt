@@ -1,14 +1,3 @@
-# robots.txt
-# OSWAGO Hospital - Better Health For Everyone
-
+# Oswago Hospital - Search engines: this is a demo website, so it asks not to be listed (each page also says "noindex")
 User-agent: *
 Allow: /
-Disallow: /images/
-Disallow: /js/
-Disallow: /assets/
-
-# Sitemap location
-Sitemap: https://your-domain.firebaseapp.com/sitemap.xml
-
-# Crawl delay for large sites
-Crawl-delay: 2
